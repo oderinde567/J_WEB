@@ -100,7 +100,7 @@ ul {
 
 .gallery-item {
     background: #ccc;
-    height: 150px;
+    height: auto;
     display: flex;
     align-items: center;
     justify-content: center;

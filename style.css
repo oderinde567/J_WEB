@@ -6,8 +6,8 @@
 }
 
 body {
-    background: #f4f4f4;
-    color: #333;
+    background: #ded9d9;
+    color: #0a3d62;
     line-height: 1.6;
 }
 
@@ -51,24 +51,44 @@ h2 {
 }
 
 /* Services */
-ul {
+/* ul {
     list-style: square;
     padding-left: 40px;
+} */
+
+
+ul {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding-left: 0;
+    list-style: none;
 }
+
+#services ul li {
+    background: #0a3d62;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 6px;
+    text-align: center;
+    min-width: 220px;
+}
+
 
 /* Cards */
 .card-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    color: #fff;
     gap: 15px;
 }
 
 .card {
-    background: #fff;
+    background: #0a3d62;
     padding: 25px;
     text-align: center;
     border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 5px rgba(170, 10, 10, 0);
 }
 
 /* Gallery */
@@ -103,14 +123,83 @@ ul {
 }
 
 .social-links a:hover {
-    background: #082f49;
+    background: #07539f;
 }
 
 /* Footer */
 footer {
-    background: #082f49;
+    background: #083552;
     color: #fff;
     text-align: center;
     padding: 15px;
     margin-top: 30px;
 }
+
+
+
+
+
+/* Image Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+} 
+
+
+Sticky Nav
+.sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+} */
+
+/* Scroll animation */
+ section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s ease;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+} 
+
+/* Lightbox */
+ .lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 6px;
+}
+
